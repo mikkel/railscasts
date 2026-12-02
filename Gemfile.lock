@@ -1,11 +1,11 @@
 GIT
-  remote: git://github.com/rails/exception_notification.git
+  remote: https://github.com/rails/exception_notification.git
   revision: 192a49a02d63d28b23ed41cebadfedd490929cf1
   specs:
     exception_notification (1.0.0)
 
 GIT
-  remote: git://github.com/ryanb/cancan.git
+  remote: https://github.com/ryanb/cancan.git
   revision: 63865cc7d8df9ea080e7fb1adf6ca8eeb1719ee9
   branch: 2.0
   specs:
