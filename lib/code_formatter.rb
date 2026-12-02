@@ -11,7 +11,9 @@ class CodeFormatter
       codes << code
       "\n\n#{code[:id]}\n\n"
     end
-    html = Redcarpet.new(text, :filter_html, :hard_wrap, :autolink, :no_intraemphasis).to_html
+    renderer = Redcarpet::Render::HTML.new(:filter_html => true, :hard_wrap => true)
+    markdown = Redcarpet::Markdown.new(renderer, :autolink => true, :no_intra_emphasis => true)
+    html = markdown.render(text)
     codes.each do |code|
       html.sub!("<p>#{code[:id]}</p>") do
         <<-EOS
